@@ -42,7 +42,5 @@ You can find the bill of materials in `bom.md` and `bom.csv`, I've also attached
 | Raspberry Pi Pico 2WH | 1 | Core electronics | $10.01 | $10.01 | [Link](https://core-electronics.com.au/raspberry-pi-pico-2-wh-with-headers.html) |
 | DAC | 1 | Core electronics | $5.64 | $5.64 | [Link](https://core-electronics.com.au/adafruit-pcm5100-i2s-dac-line-level-output-100db-snr.html) |
 | 20pin Female headers | 2 | Core electronics | $0.25 | $0.50 | [Link](https://core-electronics.com.au/0-100-2-54-mm-female-header-1x20-pin-straight.html) |
-| 6.5mm male to 3mm female audio cable | 1 | Jaycar | $2.88 | $2.88 | [Link](https://www.jaycar.com.au/6-5mm-stereo-plug-to-3-5mm-stereo-socket-adaptor/p/PA3590) |
-| Estimated total shipping | 1 | | | $14.00 | |
 
-Total cost: ~$46.47 (USD).
+Total cost w/o shipping ~$27.50 USD.
