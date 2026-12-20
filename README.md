@@ -8,9 +8,11 @@ This project allows you to test infinite different effects on your acoustic or e
 
 ### What's in this repo?
 
-All the firmare & KiCad project files used to build this project!
+All the KiCad project files used to build this project!
 
 You can access the KiCad project files [here](https://kicanvas.org/?repo=https://github.com/he1ias/programmable-guitar-pedal/blob/main/KiCad%20Files/).
+
+Firmware that runs the audio processing will also be hosted in this repo, however is not yet complete (I will finish it in build week). For now, basic guitar effects are in the `FX` folder and a debugging voltmeter web application can be found in 'Voltmeter'.
 
 ### How was it built?
 
@@ -25,6 +27,8 @@ I then developed the schematic using KiCad:
 ...and the PCB!
 
 ![PCB](https://raw.githubusercontent.com/he1ias/programmable-guitar-pedal/refs/heads/main/PCB.jpeg)
+
+Disclosure: footprints for the DAC, charger IC, and Pico 2 were created using Claude as the footprints couldn't be found readily online. In future, I should only use components with footprints readily available online.
 
 ![3D](https://raw.githubusercontent.com/he1ias/programmable-guitar-pedal/refs/heads/main/3D.jpeg)
 
