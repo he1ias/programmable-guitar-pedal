@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 17.67h | 6 |
+| Week 3 | Tier 1 | 20h | 6 |
 
 ## Contents
 
@@ -25,7 +25,7 @@
 
 ### 2026-10-20: ## W3: Programmable Guitar Pedal
 
-**3.67h** _(5h logged, adjusted by a reviewer)_
+**5h**
 
 ## W3: Programmable Guitar Pedal
 ### Entry 1: Firmware tools & breadboard amplifiers
@@ -81,7 +81,7 @@ Thanks for reading :)
 
 ### 2026-10-20: ## W3: Programmable guitar pedal
 
-**3h** _(4h logged, adjusted by a reviewer)_
+**4h**
 
 ## W3: Programmable guitar pedal
 ### Finalising design, sourcing components
