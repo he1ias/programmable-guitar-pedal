@@ -45,16 +45,19 @@ Disclosure: footprints for the DAC, charger IC, and Pico 2 were created using Cl
 
 You can find the bill of materials in `bom.md` and `bom.csv`, I've also attached it below. KiCad project & gerber output files can also be found in this repository, as well as `.step` and `.stl` files ready to print the 3D guitar pedal case model.
 
-| Item | Qty | Supplier | Cost/item | Total Cost | Link |
-|---|---:|---|---:|---:|---|
-| Potentiometers (w. Knobs) | 2 | LCSC | $0.57 | $1.14 | [LCSC](https://www.lcsc.com/product-detail/C470717.html) |
-| Precision potentiometers | 5 | LCSC | $0.16 | $0.80 | [LCSC](https://www.lcsc.com/product-detail/C118945.html) |
-| Op-amp | 1 | LCSC | $1.11 | $1.11 | [LCSC](https://www.lcsc.com/product-detail/C640394.html) |
-| 1/4" guitar jacks | 2 | LCSC | $0.50 | $1.00 | [LCSC](https://www.lcsc.com/product-detail/C41409495.html) |
-| JLCPCB | 1 | JLC | $4.00 | $4.00 | [JLCPCB](https://jlcpcb.com/) |
-| Raspberry Pi Pico 2WH | 1 | Core Electronics | $10.01 | $10.01 | [Core Electronics](https://core-electronics.com.au/raspberry-pi-pico-2-wh-with-headers.html) |
-| DAC | 1 | Core Electronics | $5.64 | $5.64 | [Core Electronics](https://core-electronics.com.au/adafruit-pcm5100-i2s-dac-line-level-output-100db-snr.html) |
-| 20pin Female headers | 2 | Core Electronics | $0.25 | $0.50 | [Core Electronics](https://core-electronics.com.au/0-100-2-54-mm-female-header-1x20-pin-straight.html) |
-| Passive Components | 1 | LCSC | $1.00 | $1.00 | [LCSC](https://www.lcsc.com/product-detail/C2894649.html) |
+| Item                     | Qty | Supplier         | Cost/item | Total Cost | Link |
+|--------------------------|----:|------------------|----------:|-----------:|------|
+| Potentiometers (w. Knobs) | 2  | LCSC             | $0.57     | $1.14      | https://www.lcsc.com/product-detail/C470717.html |
+| Precision potentiometers | 5  | LCSC             | $0.16     | $0.80      | https://www.lcsc.com/product-detail/C118945.html |
+| Op-amp                   | 1  | LCSC             | $1.11     | $1.11      | https://www.lcsc.com/product-detail/C640394.html |
+| 1/4" guitar jacks         | 2  | LCSC             | $0.50     | $1.00      | https://www.lcsc.com/product-detail/C41409495.html |
+| JLCPCB                   | 1  | JLC              | $4.00     | $4.00      | https://jlcpcb.com/ |
+| Raspberry Pi Pico 2WH    | 1  | Core electronics | $10.01    | $10.01     | https://core-electronics.com.au/raspberry-pi-pico-2-wh-with-headers.html |
+| DAC                      | 1  | Core electronics | $5.64     | $5.64      | https://core-electronics.com.au/adafruit-pcm5100-i2s-dac-line-level-output-100db-snr.html |
+| 20pin Female headers     | 2  | Core electronics | $0.25     | $0.50      | https://core-electronics.com.au/0-100-2-54-mm-female-header-1x20-pin-straight.html |
+| 1uF Capacitor            | 5  | LCSC             | $0.13     | $0.65      | https://www.lcsc.com/product-detail/C22391164.html |
+| 1k Resistor              | 1  | LCSC             | $0.39     | $0.39      | https://www.lcsc.com/product-detail/C2894660.html |
+| 10k Resistor             | 1  | LCSC             | $0.39     | $0.39      | https://www.lcsc.com/product-detail/C2894649.html |
+| 1M Resistor              | 1  | LCSC             | $0.87     | $0.87      | https://www.lcsc.com/product-detail/C2903250.html |
 
-Total cost w/o shipping ~$26 USD.
+Total cost w/o shipping ~$26.50 USD.
